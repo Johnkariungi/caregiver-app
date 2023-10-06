@@ -1,0 +1,39 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "type": "java",
+            "name": "Debug (Launch) - Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Debug (Launch)-AddTwoNumbers",
+            "request": "launch",
+            "mainClass": "AddTwoNumbers"
+        },
+        {
+            "type": "java",
+            "name": "Debug (Launch)-FirstBadVersion",
+            "request": "launch",
+            "mainClass": "FirstBadVersion"
+        },
+        {
+            "type": "java",
+            "name": "Debug (Launch)-IndicesOf2NumsThatAdd2aGivenTargert",
+            "request": "launch",
+            "mainClass": "IndicesOf2NumsThatAdd2aGivenTargert"
+        },
+        {
+            "type": "java",
+            "name": "Debug (Launch)-RangeOfSumQueryImmutable",
+            "request": "launch",
+            "mainClass": "RangeOfSumQueryImmutable"
+        }
+    ]
+}

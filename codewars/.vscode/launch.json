@@ -1,0 +1,11 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "CodeLens (Launch) - SumDigitsDigitalRoot",
+            "request": "launch",
+            "mainClass": "SumDigitsDigitalRoot",
+            "projectName": "codewars_9510817"
+        }
+    ]
+}
