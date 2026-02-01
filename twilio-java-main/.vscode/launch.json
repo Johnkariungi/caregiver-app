@@ -1,0 +1,84 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ExamplePristineHealth",
+            "request": "launch",
+            "mainClass": "com.twilio.example.ExamplePristineHealth",
+            "projectName": "twilio"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Example",
+            "request": "launch",
+            "mainClass": "com.twilio.example.Example",
+            "projectName": "twilio"
+        },
+        {
+            "type": "java",
+            "name": "TwiMLResponseExample",
+            "request": "launch",
+            "mainClass": "com.twilio.example.TwiMLResponseExample",
+            "projectName": "twilio"
+        },
+        {
+            "type": "java",
+            "name": "URLShortener",
+            "request": "launch",
+            "mainClass": "com.twilio.example.URLShortener",
+            "projectName": "twilio"
+        },
+        {
+            "type": "java",
+            "name": "ValidationExample",
+            "request": "launch",
+            "mainClass": "com.twilio.example.ValidationExample",
+            "projectName": "twilio"
+        },
+        {
+            "type": "java",
+            "name": "CallCreatorExample",
+            "request": "launch",
+            "mainClass": "com.twilio.example.resource.CallCreatorExample",
+            "projectName": "twilio"
+        },
+        {
+            "type": "java",
+            "name": "CallDeleterExample",
+            "request": "launch",
+            "mainClass": "com.twilio.example.resource.CallDeleterExample",
+            "projectName": "twilio"
+        },
+        {
+            "type": "java",
+            "name": "CallFetcherExample",
+            "request": "launch",
+            "mainClass": "com.twilio.example.resource.CallFetcherExample",
+            "projectName": "twilio"
+        },
+        {
+            "type": "java",
+            "name": "CallReaderExample",
+            "request": "launch",
+            "mainClass": "com.twilio.example.resource.CallReaderExample",
+            "projectName": "twilio"
+        },
+        {
+            "type": "java",
+            "name": "CallUpdaterExample",
+            "request": "launch",
+            "mainClass": "com.twilio.example.resource.CallUpdaterExample",
+            "projectName": "twilio"
+        }
+    ]
+}
