@@ -46,3 +46,6 @@ app-example
 venv/
 .env
 .env.*
+sorflow_internal.so
+sorflow_internal.so
+*.so
