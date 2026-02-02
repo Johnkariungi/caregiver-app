@@ -49,3 +49,4 @@ venv/
 sorflow_internal.so
 sorflow_internal.so
 *.so
+*.so
